@@ -1,7 +1,7 @@
 ---
 title: SAA 和 ACE 差在哪：我的讀後筆記
 date: 2026-12-16
-tags: [證照, AWS, Google Cloud]
+tags: [雲端證照, AWS, Google Cloud]
 ---
 ## 學了什麼
 SAA 著重在 AWS 上做架構取捨，ACE 則著重 Google Cloud 的部署與維運。
