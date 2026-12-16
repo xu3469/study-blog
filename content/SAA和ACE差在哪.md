@@ -13,4 +13,3 @@ SAA 著重在 AWS 上做架構取捨，ACE 則著重 Google Cloud 的部署與�
 延伸閱讀：[[我的學習部落格會怎麼運作]]
 
 原文：[雲端證照該考哪張？](https://www.cxcxc.io/blog/which-cloud-certification/)
-測試用，等一下拿掉
